@@ -147,3 +147,6 @@ blocks are not assessed; negation detection is simple; AI output can be wrong.
 Trained biomedical NER (e.g. scispaCy or a biomedical transformer) evaluated on annotated data; LOINC / UMLS
 mapping; retrieval for long documents; more Indian languages and voice output; trend charts across reports;
 on-device language model for privacy; clinician review and usability studies.
+
+#Author
+Shubham Kumar
