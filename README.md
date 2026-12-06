@@ -148,5 +148,5 @@ Trained biomedical NER (e.g. scispaCy or a biomedical transformer) evaluated on 
 mapping; retrieval for long documents; more Indian languages and voice output; trend charts across reports;
 on-device language model for privacy; clinician review and usability studies.
 
-#Author
+## Author
 Shubham Kumar
